@@ -13,8 +13,8 @@ android {
         applicationId = "com.notflix.app"
         minSdk = 24
         targetSdk = 36
-        versionCode = 13
-        versionName = "1.3"
+        versionCode = 26
+        versionName = "1.0.20"
         vectorDrawables.useSupportLibrary = true
     }
 

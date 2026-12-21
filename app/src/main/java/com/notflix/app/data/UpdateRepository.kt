@@ -26,11 +26,15 @@ class UpdateRepository {
 
     companion object {
         private const val REPO_RAW =
+            "https://raw.githubusercontent.com/steamixtvlive/NOTFL-X"
+        private const val LEGACY_REPO_RAW =
             "https://raw.githubusercontent.com/steamixtvlive/Steamix-TV"
         const val DEFAULT_UPDATE_URL = "$REPO_RAW/main/update.json"
         private val UPDATE_URLS = listOf(
             DEFAULT_UPDATE_URL,
-            "$REPO_RAW/master/update.json"
+            "$LEGACY_REPO_RAW/main/update.json",
+            "$REPO_RAW/master/update.json",
+            "$LEGACY_REPO_RAW/master/update.json"
         )
     }
 
